@@ -1,0 +1,13 @@
+{
+  "aad": "QA-SEAL-2|<month>|<chain_index>|<id>",
+  "chain_index": 4,
+  "cipher": "AES-256-GCM",
+  "ct": "1IxV6Sy5O/aRPBufsixszrCq4YaOUZsios5i7CIASal4tuCSyk/c1CT/L1Oc0dpbVqYOndtCMFKqIO/95d0wh/o6Z2km55q5FNmLLIUuTxnSl1vLNqUIGiWVrRFGZugC4L/3WIQlJxdOozyiKMV3BKIQG9kDLr5kTNZLsKJQqqrFxuTz9Eju6JswFfxuxgFpCxegT2Ddx+fJ79Ilm/iGYFm3A/FX7EGUiQuNlRwe6EYIlklOJGguG65HBMB+Cl/kaqVrGvhffSNLb7kBf9shnkn3TQNh+r8AD3qp41wpONtveF2m3nLlSjxn2vybNPqW1tJHmLL8MVIwcKjOmptvprX8c1EBM6ZoqFr/ENJ4d+KCQVaBpyW0EGR47Bgtnpb51CI808q5CeH6+G0KVxI3HQllMxb/EdRDYJVUz425GDfhyGQxSko5Wz25x95eDkXBVNmUEO+mEFLiS54+z7FXaYafBzLT5S60SiQE0omW3IxSeNKYron0xhlSrIjTxyhHyTV5o360dfbwED/ahAHkCO19dhCbqvGlB+XknMoXMiV04DZPixPC2w6Vt4AaUj1MeHwrAqVgIU1WRRIIInunjEQcWCt4QfAwZAKVmx3jf0MLvA1EH+1+lwtZF0BJH0S688NVp3uIUSQg4iAoE9RovUmFrXCznAV6dw8VDfAK+rMLkPzpwGXutflWR/KTcR1JeAlsFYcLeZdUBywH0a+9z9v7mmvFALE0O8di18g4rD17pd8kFg3Qqo50909Dovudm+nNYqysi1NizALNc9tCCjGeBQL5eyyAYJ96UN1LKl91vF1sEe3kUsW3t/hdAWbO59C458zFCgjBJh9wUDwFUgEAOeT8GjMycbT01RMVvUaZfty7xS3buIqR5tmhVJBCfn5fKnx3NfH4RMScOcuMtkbWjUyk2u57gfliROGfSYUGaCIfJp99xQw6AJdWin0JRARAza7bwUpxpan8+uJ/YsV3PWRQZh3dldLq57mAX/BaijObVJAiOZZoJhYonCwSsreOU0wVrUZQzi7Unqse0qySsGu2RDFeRiTaMAgdHLHM3cn/VX1oCvWHv/OToWzXxIXE3ANjuULzhpEMhb8Jn6EPXWRSeUKHDFZWQr3O3K8fzqM6V01ETwwvT4E4R2t6kMJMVaWESRjxVcYIKDuiqoI3R3ELPA3p6M0GDevz65q27bbknbRv9osyTGKLJfi7vfb8E0+zKYJEq9RWzrSJoIlTSZ0CMSsTCtlsN/QWDJ4U9ovVOtczGySGyZxm9gM=",
+  "format": "QA-SEAL-2",
+  "id": "unrestricted.index.hedged_0.50",
+  "kdf": "HKDF-SHA256(K_m, info='QA-SEAL-2|<month>|<id>|key'); nonce info is 'QA-SEAL-2|<month>|<id>|nonce|<sha256 of plaintext>' -- a synthetic IV, so re-sealing the same book reproduces the ciphertext and a different book cannot reuse a nonce",
+  "month": "2026-11",
+  "nonce": "0DrWgnLSkSAFlFOq",
+  "note": "Decrypt with the month key K_m released for this month, then check the recovered bytes against this manifest row's book_sha256. K_m itself is checked by hashing it forward chain_index times onto the published anchor.",
+  "plaintext_sha256": "45b0c12e6611264b07de9017a69b043c7c136b743e92989dd081cc41aa185eff"
+}

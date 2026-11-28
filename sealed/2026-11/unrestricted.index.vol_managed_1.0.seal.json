@@ -1,0 +1,13 @@
+{
+  "aad": "QA-SEAL-2|<month>|<chain_index>|<id>",
+  "chain_index": 4,
+  "cipher": "AES-256-GCM",
+  "ct": "LLtPXQdLiSMLB8MArX7lN36cIt+TLMXCRP8TwHPnc3nC8VgvGV5blZkjuTldkj9C9ncoClK5kujkOMUa0qBwdhXU2M+fFIlNgBiYGTAHSMnmVs+Q2bJM3uFbzUmAJJHrR/42SImwwjHEjl/94nvw7c9RKiK3fwtK8E7AzTaZ1p150uOob/gTtq67ccOuj5lB+BPUsNr6gK3/9PfCW2GaavqO1FRT91xp8sOqWFDR09kUaP0EzqSp/IiZH72vuu+rkfTi1JVA5Vkv3RLMntNT+s2jsSxSsAh/OxKA1vD2/apcGPq+ESUE++1K/lEogWkY0q3OE0qbz+nRNpnkR1mLO+PIS1/qUlL3TtxMeBWYdBqEZyImrPCkZWOPB80l9J3pI8zc9ydBAMYj9t3bUzjx6YjCHKOkZ82GQZlPL95JXT3dsGmE6KbgVfQUYL2skaQ6vArAGiiUsPWMrgRktpyy1lTOGRoSNkrJOHY/qGm6dWWZxA/hxLoWH7WuFFb3Kh2ZSyVmFWSEihwUTMvf4GBtRnYeS30dOLMvQ4jBraT0pYeyZulp9spnApUdNPjkjnZKHflTEqqTM/cdx1PxnhKAK9ECqdIh0mtSMlDPSaWisPK0OtGn3s2qYyIaQYMNl/jMUfgLJt/AxD/1MaO/4wMhX/wSQTqMEuYIFAQmcrTbSc/Ef7IaaSxcmI38pYr0zS718V8rOpM2ES6x33uA3VP6ne6PlKeAMaQy76Q5fDQjYUAn9FURO1AS1CmAP14Vy3HcTKx4Qocuvp9v+PzQPi1JVe3P0ZuGqBmexq9gJdZ9/S3jo2DpD6Ou70jRB0rQvsHcas5wNkJ/rWG8CnD/326bhm2q1R6IZv7YxymEM3QOjYqOeOTaTLa3V7S3o3NbMnbPeN2LttIAxzDjcb/1Mva9FpIk35LUbtj9eICl30cYW1mylyqqns1x8gaNZql+rCuahK7/g9ggVv8/pii6PxeAGQ+5M5rZt+39r9HAE4zq4Tv4s+QQ8dv3ElDINaoBnZYsldW+TolPp342DNrtDFvwLhm4dUK4dLtodEFWahLYKsxZY/LfxecsGGL8xfuhqFFWQgv/dBixQC64D59x8uXpjZEBnfaAr4sEni+tVjRsbDREV7eiRgz+G4JSHKmANN6Q6GYxauT1P5deFOyeDsgsDlqGbDjZ5O1m4GHqyIdlAzhcTt/o7glrloGZazDJl8u21SjD6GjJkFgBTYtibIIXr4rRHvo5PYsKHy6wdrIe",
+  "format": "QA-SEAL-2",
+  "id": "unrestricted.index.vol_managed_1.0",
+  "kdf": "HKDF-SHA256(K_m, info='QA-SEAL-2|<month>|<id>|key'); nonce info is 'QA-SEAL-2|<month>|<id>|nonce|<sha256 of plaintext>' -- a synthetic IV, so re-sealing the same book reproduces the ciphertext and a different book cannot reuse a nonce",
+  "month": "2026-11",
+  "nonce": "qfslw1xxrdjOK+cU",
+  "note": "Decrypt with the month key K_m released for this month, then check the recovered bytes against this manifest row's book_sha256. K_m itself is checked by hashing it forward chain_index times onto the published anchor.",
+  "plaintext_sha256": "41db6eb4591ddde85b25e66a63e9a02820c108794aaac6a163f4619a72bae94b"
+}

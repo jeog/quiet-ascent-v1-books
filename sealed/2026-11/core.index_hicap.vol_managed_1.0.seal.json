@@ -1,0 +1,13 @@
+{
+  "aad": "QA-SEAL-2|<month>|<chain_index>|<id>",
+  "chain_index": 4,
+  "cipher": "AES-256-GCM",
+  "ct": "y0FUiRHOxX7LKJl+vW4t7sOdxW0CFQgCmwgsv+QYHHgg3fUQZbDqLXB8nCDgUdTBlIkmGG9SErE/TNG0q7DzJ2fGuj3SLfm+QhFfxPSakZwAqJGXhmGuR02hHV4twS77pF268ee84Fmwu3iuPnaeGWYTYlT797qA29fQ/yrYwBYyojidA+AzdN6aisPm1h2OwZC0ZihenqtVfK2RGF05XWYHDw0YNqJ7nJTYimLlIgT9SbDTNkCfI2E6sTRa2Q3EXJYqr6YnsDu6nNC/T0TO0ZG8G6AqOikvidX9V5thQLic6D/b1Ej0ayn0zu+VzWzRHxWke47L0lspJmhVW+AcmhU0VZA1xim1RlDlR2q7fz43/QEsZjUnZgsLFjg5VsxyhMeubVjLyD/Z2K0F+/8ieRmRwUSNeYMW3RlaCnTTD/RH1rYRS5t2PFLXIJXzfcnG2Zd6d57MnGBTMJhwZu3fLInYWOGWwaNhcphXgdPGjd7a1qtBuNc+3Ihsi5ONE/xBi8SkFNFzs5eQXAT6L0XuItW90dVvDIFZ7KlkpNAEkMKlJg3cOBxbQVFnm7vTHXPPM8Xx3DMBMabQT3LeSOyD2rNJP1cZbyrzhAtsXAuqtYxUuvKM3wYQ3d37DAHNwlx7D2jQC4xSb5K3go8h++DwBM73wDj+HjcX0khrKi3MHMYnuoQDNYnstyTKP3yJ/a+Cgr67Us0+3vDqL2EOnzlP2VnBk1ZnekEfE/9IyUDErVBkdtIK4LsTc9+BQdd15SMcVDmYOLoLLUMHUo9ZtukPkQYjykDXNEyouj/4q2QLU0JgzwenvylK69xTe8p3UKlDLpIAWe/soEiXtrqd4/WLV/0T1J5A3DonNY1RLQX6kWBaTTCNrL+MWlH9j5KUocp5jIeBa+5mwq62bZFzQrIcLSlOCp64IwRPRPG7Os0RdvPNVcTIwxmyFDESJhy5XwHavj61Wu3qLMNdpqw9MCslDLXNsXQkAAXC8rU8IkNRW9/cFJohFSEBVIjfdl42u08RmqFt89A3aUbsSHAx/Lk+8bCRI+voh8seKPGQyZuRV3zpD1QXzFHO/9ndHQjT05xOmJgvTGbDBZKd9e4+WPjN6JY=",
+  "format": "QA-SEAL-2",
+  "id": "core.index_hicap.vol_managed_1.0",
+  "kdf": "HKDF-SHA256(K_m, info='QA-SEAL-2|<month>|<id>|key'); nonce info is 'QA-SEAL-2|<month>|<id>|nonce|<sha256 of plaintext>' -- a synthetic IV, so re-sealing the same book reproduces the ciphertext and a different book cannot reuse a nonce",
+  "month": "2026-11",
+  "nonce": "uv33T4A6c8BBk9GU",
+  "note": "Decrypt with the month key K_m released for this month, then check the recovered bytes against this manifest row's book_sha256. K_m itself is checked by hashing it forward chain_index times onto the published anchor.",
+  "plaintext_sha256": "f3cbb32172b3218dd9806bdc302914cc8164eb439f9bd8b9f050cc2e3057360e"
+}

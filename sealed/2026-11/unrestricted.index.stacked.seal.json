@@ -1,0 +1,13 @@
+{
+  "aad": "QA-SEAL-2|<month>|<chain_index>|<id>",
+  "chain_index": 4,
+  "cipher": "AES-256-GCM",
+  "ct": "rtEVhvsAoGZ7bd1MYqBwvJRCfr8pcAiQc+SkGHYYUoNnwYxbfKDK0xls2s4evxuRsTFIxCuhRfYXEllZUdrpdUQjoB4dUOhVipcsR9iWtEmeujERxWXx8T9sWkJClLji+yZNf0M8xdCt6Nf1uJk8pq16yGsXz0C3DhtD+MhB/8HuUqInSTn5SDvI4kQCGgLjczIZdGxNn3zyQTw8DPrEUTxTwztj5dtxVlU8ig7gqFvNhdeSwWds5fOpcM8H8Puhu2v3aOngIIiaSmz+2uFOu3BxWMwvkgYNRBuiBvXdb3vKOMUygKVUzZKSGaCf1e74+IP9TODFbTRf7diL2nDAl3nHCObDN5s8oZbyKAgznl2EPx8jrusX6YukDUR+3HT7wapnoqzRul0v4iBHj2GqZ75hYDFDGvlEEfp7DuI2OR0ciqCQeQQ1IeKbfxGjfN5nrJnXywdiQu/KDSUg3fc5mhT402eOToAEeoQPavDEU18hgwZXYHWglH+07OAS9osDhNlC2EL33+TAP/kjtpebVieFbQDfDStuUAF9TTf5ITh7Fh/JaMLE1AZuthhcT9kqm1YyDpF9NOnIgo1nb48V2a8qzqv3SS9mf0+u6NRnmf/tL/tsVDd5Z5/LoEkpmpJcEnguikZvWXCUiR7OCQJLFX+yLp0bP1oLIb9ldtZ2qPK8r5yEms0i+5LK9HEDIRFxXJgkcWv3NxnLO6PW8qe3C8vjyrH9oKpwcc/y1PGGgN3CwVeQlMgz5HpIsiRnbhXNZPUiYbX4ORVR2tTUKAL0+Ohw1hVjwvV2vLVjb1UCt9z+cq/h3ElWc8maWhtxpkcZyUmYALRfnrXX/MK+1ipjB99Ysp2C98XBSG5Yv78wPT5Wy6gTdz24FCCIsW9vxQ2XWFJg3vnO7vKJnymEG3zVsajKX/b20fSM3l2uZu0Z3UA4btNiPX+HisHDfVAxFX2O8Inw+6IsVvGwbsdw2qV4tmtlOnmCsakFqRDwAvf59feQ43u3HHrvth7PMl4Cz52V6Fx8TWa9shw4Yr7Nl3slSXE5gc9Y1yZOfILcV1diegotF/pLIl/JGPNXP6OZ+XhkSMONvKupMQuYaJzjZYdoroWt2zqIApuRXi+uRA75Kn5p+Jkl1g6BskTK0YP3R4RHL06ZNPCnbE4ZN5HDDYoDfEh5cnqaFRgkq41FM6KE2KIG/rvx7KqX7BSjxM9vPDMREvn/bHr1+gza/KjWXHo5vp52tw/neUvRegeS6PNOCaAY47OcDfvJ",
+  "format": "QA-SEAL-2",
+  "id": "unrestricted.index.stacked",
+  "kdf": "HKDF-SHA256(K_m, info='QA-SEAL-2|<month>|<id>|key'); nonce info is 'QA-SEAL-2|<month>|<id>|nonce|<sha256 of plaintext>' -- a synthetic IV, so re-sealing the same book reproduces the ciphertext and a different book cannot reuse a nonce",
+  "month": "2026-11",
+  "nonce": "aJn1wNiWHOJYHzx8",
+  "note": "Decrypt with the month key K_m released for this month, then check the recovered bytes against this manifest row's book_sha256. K_m itself is checked by hashing it forward chain_index times onto the published anchor.",
+  "plaintext_sha256": "ee6c2c82d1fb67724f6fdd2328813365ce5bf3d036f640f325d888272a866cf2"
+}
